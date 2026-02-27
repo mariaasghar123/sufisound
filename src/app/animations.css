@@ -1,0 +1,45 @@
+@keyframes letterFloat {
+  0%, 100% {
+    transform: translateY(0px);
+    text-shadow: 0 0 4px rgba(251, 191, 36, 0);
+  }
+  25% {
+    transform: translateY(-8px) scale(1.08);
+    text-shadow: 0 0 14px rgba(251, 191, 36, 0.5);
+  }
+  50% {
+    transform: translateY(0px);
+    text-shadow: 0 0 4px rgba(251, 191, 36, 0);
+  }
+  75% {
+    transform: translateY(5px) scale(0.95);
+    text-shadow: 0 0 8px rgba(251, 191, 36, 0.2);
+  }
+}
+
+@keyframes navSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes navPulse {
+  0%, 100% { opacity: 0.5; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.15); }
+}
+
+.letter-animate {
+  display: inline-block;
+  animation: letterFloat 3s ease-in-out infinite;
+}
+
+.icon-spin {
+  animation: navSpin 8s linear infinite;
+}
+
+.icon-pulse {
+  animation: navPulse 3s ease-in-out infinite;
+}
+
+.icon-pulse-fast {
+  animation: navPulse 2s ease-in-out infinite;
+}
